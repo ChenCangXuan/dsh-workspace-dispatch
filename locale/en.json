@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Workspace tools",
+    "description": "Create or adopt workspaces, start sessions in them, and dispatch tasks to independent Sessions in other directories that report their answer back as a message."
+  }
+}

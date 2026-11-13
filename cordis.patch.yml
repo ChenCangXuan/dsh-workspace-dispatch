@@ -1,0 +1,9 @@
+# dsh-workspace-dispatch bundle patch
+#
+# One row owns all workspace provisioning tools, so the official Plugins list
+# has one visible switch. Tunables live in the profile's cordis.patch.yml as an
+# id-targeted override; this file states no config so reinstall never overwrites
+# user settings.
+- insert:
+    - id: workspace-tools
+      name: dsh-workspace-dispatch
